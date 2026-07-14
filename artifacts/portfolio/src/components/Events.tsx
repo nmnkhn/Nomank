@@ -80,13 +80,11 @@ export function Events() {
               </motion.div>
 
               <motion.div whileHover={{ borderColor: "rgba(220,80,50,0.5)", backgroundColor: "rgba(220,80,50,0.06)" }} transition={{ duration: 0.3 }} className="border border-primary/30 bg-primary/5 p-7">
-                <div className="font-mono text-xs text-primary uppercase tracking-widest mb-3">The standard</div>
-                <blockquote className="text-xl font-bold leading-tight text-white">
-                  "Let's build something real.<br />
-                  <motion.span className="inline-block text-primary" animate={{ opacity: [1, 0.5, 1] }} transition={{ duration: 3, repeat: Infinity }}>
-                    Brand-first. Creator-fair. Always."
-                  </motion.span>
+                <div className="font-mono text-xs text-primary uppercase tracking-widest mb-3">On the craft</div>
+                <blockquote className="text-xl font-light leading-relaxed text-white/80 italic">
+                  "Marketing is no longer about the stuff that you make, but about the stories you tell."
                 </blockquote>
+                <div className="mt-4 font-mono text-xs text-primary uppercase tracking-widest">— Seth Godin</div>
               </motion.div>
             </div>
           </FadeIn>

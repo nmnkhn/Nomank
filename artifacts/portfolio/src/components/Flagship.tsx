@@ -115,6 +115,16 @@ export function Flagship() {
             </FadeIn>
           </div>
         </div>
+
+        {/* Pull quote */}
+        <FadeIn delay={0.2}>
+          <div className="mt-16 border-l-2 border-primary pl-6 max-w-2xl">
+            <p className="text-xl md:text-2xl font-light text-white/80 leading-relaxed italic">
+              "Content builds relationships. Relationships are built on trust. Trust drives revenue."
+            </p>
+            <div className="mt-3 font-mono text-xs text-primary uppercase tracking-widest">— Andrew Davis</div>
+          </div>
+        </FadeIn>
       </div>
     </section>
   );

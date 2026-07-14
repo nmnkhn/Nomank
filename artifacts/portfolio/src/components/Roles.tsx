@@ -151,6 +151,18 @@ export function Roles() {
           <BrandsTicker />
         </div>
       </div>
+
+      {/* Pull quote */}
+      <div className="container mx-auto px-6 mt-16">
+        <FadeIn>
+          <div className="border-l-2 border-primary pl-6 max-w-2xl">
+            <p className="text-xl md:text-2xl font-light text-white/80 leading-relaxed italic">
+              "Good marketing makes the company look smart. Great marketing makes the customer feel smart."
+            </p>
+            <div className="mt-3 font-mono text-xs text-primary uppercase tracking-widest">— Joe Chernov</div>
+          </div>
+        </FadeIn>
+      </div>
     </section>
   );
 }
