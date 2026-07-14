@@ -11,13 +11,15 @@ import { Talent } from '@/components/Talent';
 import { Events } from '@/components/Events';
 import { Philosophy } from '@/components/Philosophy';
 import { Contact } from '@/components/Contact';
+import { CustomCursor } from '@/components/Cursor';
 
 const queryClient = new QueryClient();
 
 function Portfolio() {
   return (
     <div className="min-h-screen bg-background text-foreground bg-grid-pattern relative">
-      <div className="noise-bg"></div>
+      <CustomCursor />
+      <div className="noise-bg" />
       <Navbar />
       <main>
         <Hero />
