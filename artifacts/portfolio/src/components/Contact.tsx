@@ -83,6 +83,15 @@ export function Contact() {
                 Get in touch
               </MagneticButton>
             </FadeIn>
+            <FadeIn delay={0.4} className="mt-10 hidden lg:block">
+              <div className="rounded-lg overflow-hidden border border-white/10 max-w-xs">
+                <img
+                  src="https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUydjBqa2VzdmI3eGIzenhnZmx1cDZrOWdybmN0YnBoOW11Nnl0amNqeSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xUOxf0EniRe3ll2u8U/giphy.gif"
+                  alt=""
+                  className="w-full object-cover"
+                />
+              </div>
+            </FadeIn>
           </div>
 
           {/* Right */}
