@@ -55,44 +55,9 @@ export function Origin() {
       </div>
 
       <div className="container mx-auto px-6 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-start">
+        <div className="max-w-2xl">
 
-          {/* Decorative panel — desktop only */}
-          <div className="lg:col-span-5 relative hidden lg:block">
-            <FadeIn direction="right">
-              <div className="aspect-[4/5] w-full border border-white/10 relative p-6 flex flex-col justify-between overflow-hidden">
-                <div className="absolute top-0 right-0 w-32 h-32 bg-primary/20 blur-[50px] rounded-full" />
-                <div className="w-8 h-8 border-t border-l border-white/30" />
-                <div className="self-end w-8 h-8 border-b border-r border-primary" />
-                <div className="absolute inset-0 pointer-events-none">
-                  <div className="w-[1px] h-full bg-white/5 absolute left-1/3" />
-                  <div className="w-full h-[1px] bg-white/5 absolute top-2/3" />
-                </div>
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <motion.span
-                    className="font-bold tracking-tighter text-white/5 select-none"
-                    style={{ fontSize: "9rem", lineHeight: 1 }}
-                    animate={{ opacity: [0.04, 0.1, 0.04] }}
-                    transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-                  >
-                    NK
-                  </motion.span>
-                </div>
-                <div className="absolute bottom-8 left-8 space-y-4">
-                  <div>
-                    <div className="font-mono text-[10px] text-muted-foreground uppercase tracking-widest mb-1">Career span</div>
-                    <div className="text-2xl font-bold">1.5+ yrs</div>
-                  </div>
-                  <div>
-                    <div className="font-mono text-[10px] text-muted-foreground uppercase tracking-widest mb-1">Tracks mastered</div>
-                    <div className="text-2xl font-bold">3</div>
-                  </div>
-                </div>
-              </div>
-            </FadeIn>
-          </div>
-
-          <div className="lg:col-span-7 lg:pl-12">
+          <div className="">
             <FadeIn>
               <div className="flex items-center gap-3 mb-6">
                 <div className="w-2 h-2 bg-primary rounded-full" />
