@@ -55,7 +55,7 @@ export function Origin() {
       </div>
 
       <div className="container mx-auto px-6 relative z-10">
-        <div className="max-w-2xl">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
 
           <div className="">
             <FadeIn>
@@ -86,6 +86,19 @@ export function Origin() {
                 >
                   That's how I operate. Brand-first. Creator-fair. Always.
                 </motion.p>
+              </div>
+            </FadeIn>
+          </div>
+
+          {/* GIF panel */}
+          <div className="hidden lg:flex items-center justify-center">
+            <FadeIn direction="left">
+              <div className="relative rounded-lg overflow-hidden border border-white/10">
+                <img
+                  src="https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUydWFyOXYxY252NzFhdzJnNDB5a2xmYjNqMTVrNmVwZXpoZHMwNnB5ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Ta5FB2MLDCb1Njcy1d/giphy.gif"
+                  alt=""
+                  className="w-full max-w-sm object-cover"
+                />
               </div>
             </FadeIn>
           </div>
