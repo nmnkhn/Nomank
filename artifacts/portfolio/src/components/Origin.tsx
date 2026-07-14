@@ -55,7 +55,7 @@ export function Origin() {
       </div>
 
       <div className="container mx-auto px-6 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-start">
 
           {/* Decorative panel — desktop only */}
           <div className="lg:col-span-5 relative hidden lg:block">
