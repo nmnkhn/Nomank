@@ -111,14 +111,14 @@ export function Roles() {
   const inView  = useInView(lineRef, { once: true });
 
   return (
-    <section className="py-20 relative bg-zinc-950 border-t border-white/5">
-      <div className="container mx-auto px-6">
+    <section className="py-14 md:py-20 relative bg-zinc-950 border-t border-white/5">
+      <div className="container mx-auto px-4 md:px-6">
         <FadeIn>
           <div className="font-mono text-xs text-primary tracking-widest uppercase mb-3">01 — Influencer Marketing</div>
-          <h2 className="text-4xl md:text-6xl font-bold tracking-tighter uppercase mb-3">
+          <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold tracking-tighter uppercase mb-3">
             Roles, Scale &amp; Operations.
           </h2>
-          <p className="text-muted-foreground text-base max-w-xl mb-12">
+          <p className="text-muted-foreground text-sm md:text-base max-w-xl mb-8 md:mb-12">
             Three roles. One through-line: build the system, own the output, don't wait to be told.
           </p>
         </FadeIn>
@@ -153,10 +153,10 @@ export function Roles() {
       </div>
 
       {/* Pull quote */}
-      <div className="container mx-auto px-6 mt-16">
+      <div className="container mx-auto px-4 md:px-6 mt-10 md:mt-16">
         <FadeIn>
-          <div className="border-l-2 border-primary pl-6 max-w-2xl">
-            <p className="text-xl md:text-2xl font-light text-white/80 leading-relaxed italic">
+          <div className="border-l-2 border-primary pl-5 md:pl-6 max-w-2xl">
+            <p className="text-lg md:text-2xl font-light text-white/80 leading-relaxed italic">
               "Good marketing makes the company look smart. Great marketing makes the customer feel smart."
             </p>
             <div className="mt-3 font-mono text-xs text-primary uppercase tracking-widest">— Joe Chernov</div>

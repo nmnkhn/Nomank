@@ -61,22 +61,22 @@ function ContactRow({ label, value, href, mono = false }: { label: string; value
 
 export function Contact() {
   return (
-    <section id="contact" className="py-32 relative bg-zinc-950 border-t border-white/10 overflow-hidden">
+    <section id="contact" className="py-14 md:py-24 relative bg-zinc-950 border-t border-white/10 overflow-hidden">
       {/* Ambient glow */}
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[200px] bg-primary/10 blur-[100px] rounded-full pointer-events-none" />
 
-      <div className="container mx-auto px-6 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
+      <div className="container mx-auto px-4 md:px-6 relative z-10">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-16">
 
           {/* Left */}
           <div>
             <FadeIn>
-              <h2 className="text-5xl md:text-8xl font-bold uppercase tracking-tighter mb-6 leading-[0.85]">
+              <h2 className="text-5xl md:text-7xl lg:text-8xl font-bold uppercase tracking-tighter mb-5 leading-[0.85]">
                 Make<br />Your<br />Move.
               </h2>
             </FadeIn>
             <FadeIn delay={0.2}>
-              <p className="text-xl text-muted-foreground font-light max-w-md mb-12">
+              <p className="text-base md:text-xl text-muted-foreground font-light max-w-md mb-8 md:mb-12">
                 Based in Mumbai. Open to relocation. Ready to build something real.
               </p>
               <MagneticButton href="mailto:nomankhan60496@gmail.com">
@@ -88,7 +88,7 @@ export function Contact() {
           {/* Right */}
           <div className="flex flex-col justify-end">
             <FadeIn delay={0.4}>
-              <div className="space-y-6 border-l border-white/10 pl-8">
+              <div className="space-y-6 border-l border-white/10 pl-5 md:pl-8">
                 <ContactRow label="Phone"    value="+91 81493 23896"             href="tel:+918149323896" />
                 <ContactRow label="Email"    value="nomankhan60496@gmail.com"    href="mailto:nomankhan60496@gmail.com" mono />
                 <ContactRow label="LinkedIn" value="linkedin.com/in/nomankhan09" href="https://linkedin.com/in/nomankhan09" />
@@ -106,7 +106,7 @@ export function Contact() {
 
         {/* Footer */}
         <FadeIn delay={0.6}>
-          <div className="mt-32 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-sm font-mono text-muted-foreground uppercase tracking-wider">
+          <div className="mt-12 md:mt-20 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-sm font-mono text-muted-foreground uppercase tracking-wider">
             <div>&copy; {new Date().getFullYear()} Noman Khan. All rights reserved.</div>
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />

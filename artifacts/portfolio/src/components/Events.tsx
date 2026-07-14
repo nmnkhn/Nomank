@@ -22,13 +22,13 @@ const sponsors = ["Mastercard", "Snitch", "Teachers Whisky"];
 
 export function Events() {
   return (
-    <section className="py-20 relative border-t border-white/5 overflow-hidden">
+    <section className="py-14 md:py-20 relative border-t border-white/5 overflow-hidden">
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/3 to-transparent pointer-events-none" />
 
       <div className="container mx-auto px-6 relative z-10">
         <FadeIn>
           <div className="font-mono text-xs text-primary tracking-widest uppercase mb-3">03 — Events, Live Touring &amp; Production</div>
-          <h2 className="text-4xl md:text-6xl font-bold tracking-tighter uppercase mb-12 leading-[0.9]">
+          <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold tracking-tighter uppercase mb-8 md:mb-12 leading-[0.9]">
             On-Ground.<br />On-Tour.<br />On-Brand.
           </h2>
         </FadeIn>

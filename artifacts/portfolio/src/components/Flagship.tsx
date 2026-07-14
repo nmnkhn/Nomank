@@ -31,7 +31,7 @@ export function Flagship() {
   const inView  = useInView(numRef, { once: true });
 
   return (
-    <section className="py-20 relative overflow-hidden border-t border-white/5">
+    <section className="py-14 md:py-20 relative overflow-hidden border-t border-white/5">
       <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/40 pointer-events-none" />
 
       <div className="absolute top-1/2 right-0 -translate-y-1/2 pointer-events-none opacity-10">
@@ -45,7 +45,7 @@ export function Flagship() {
       <div className="container mx-auto px-6 relative z-10">
         <FadeIn>
           <div className="font-mono text-xs text-primary tracking-widest uppercase mb-3">Flagship · Campaigns</div>
-          <h2 className="text-4xl md:text-6xl font-bold tracking-tighter uppercase mb-12">
+          <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold tracking-tighter uppercase mb-8 md:mb-12">
             Flagship Campaign &amp;<br />Performance Stack.
           </h2>
         </FadeIn>

@@ -206,7 +206,7 @@ const stats = [
 /* ============================== MAIN EXPORT ============================== */
 export function Talent() {
   return (
-    <section className="py-32 relative bg-zinc-950 border-t border-white/5 overflow-hidden">
+    <section className="py-14 md:py-24 relative bg-zinc-950 border-t border-white/5 overflow-hidden">
 
       {/* Background atmosphere */}
       <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[120px] pointer-events-none" />
@@ -217,7 +217,7 @@ export function Talent() {
         {/* Header */}
         <FadeIn>
           <div className="font-mono text-xs text-primary tracking-widest uppercase mb-4">02 — Talent & Artist Management</div>
-          <h2 className="text-4xl md:text-6xl font-bold tracking-tighter uppercase leading-[0.9] mb-4">
+          <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold tracking-tighter uppercase leading-[0.9] mb-4">
             Managing at<br/>the Highest Level.
           </h2>
           <p className="text-muted-foreground font-mono text-sm mb-0">
@@ -228,7 +228,7 @@ export function Talent() {
         <Marquee />
 
         {/* Main two-column layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start mb-24">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-16 items-start mb-12 md:mb-20">
 
           {/* LEFT — 3D photo card */}
           <FadeIn direction="right">
@@ -241,7 +241,7 @@ export function Talent() {
           {/* RIGHT — Stats + intro */}
           <div>
             <FadeIn delay={0.1}>
-              <div className="grid grid-cols-3 gap-4 mb-10">
+              <div className="grid grid-cols-3 gap-2 md:gap-4 mb-8 md:mb-10">
                 {stats.map((s, i) => (
                   <div key={i} className="border border-white/5 bg-white/[0.02] p-4 text-center">
                     <div className="text-3xl font-bold tracking-tighter mb-1">
