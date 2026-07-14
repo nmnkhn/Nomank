@@ -18,7 +18,7 @@ export function Navbar() {
       animate={{ y: 0 }}
       transition={{ duration: 0.8, ease: [0.21, 0.47, 0.32, 0.98] }}
       className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 ${
-        scrolled ? "bg-black/80 backdrop-blur-md py-4 border-b border-white/5" : "bg-transparent py-8"
+        scrolled ? "bg-zinc-900/90 backdrop-blur-md py-4 border-b border-white/5" : "bg-transparent py-8"
       }`}
     >
       <div className="container mx-auto px-6 flex justify-between items-center">

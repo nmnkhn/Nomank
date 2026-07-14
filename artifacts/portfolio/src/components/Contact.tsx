@@ -61,7 +61,7 @@ function ContactRow({ label, value, href, mono = false }: { label: string; value
 
 export function Contact() {
   return (
-    <section id="contact" className="py-14 md:py-24 relative bg-zinc-950 border-t border-white/10 overflow-hidden">
+    <section id="contact" className="py-14 md:py-24 relative bg-zinc-900 border-t border-white/10 overflow-hidden">
       {/* Ambient glow */}
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[200px] bg-primary/10 blur-[100px] rounded-full pointer-events-none" />
 

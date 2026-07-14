@@ -111,7 +111,7 @@ export function Roles() {
   const inView  = useInView(lineRef, { once: true });
 
   return (
-    <section className="py-14 md:py-20 relative bg-zinc-950 border-t border-white/5">
+    <section className="py-14 md:py-20 relative bg-zinc-900 border-t border-white/5">
       <div className="container mx-auto px-4 md:px-6">
         <FadeIn>
           <div className="font-mono text-xs text-primary tracking-widest uppercase mb-3">01 — Influencer Marketing</div>

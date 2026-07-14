@@ -206,7 +206,7 @@ const stats = [
 /* ============================== MAIN EXPORT ============================== */
 export function Talent() {
   return (
-    <section className="py-14 md:py-24 relative bg-zinc-950 border-t border-white/5 overflow-hidden">
+    <section className="py-14 md:py-24 relative bg-zinc-900 border-t border-white/5 overflow-hidden">
 
       {/* Background atmosphere */}
       <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[120px] pointer-events-none" />
