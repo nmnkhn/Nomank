@@ -2,10 +2,10 @@ import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { FadeIn } from "./FadeIn";
 
-const QUOTE_WORDS    = "Most people sell follower counts and empty promises.".split(" ");
-const HIGHLIGHT_WORDS = "I sell precision, strategy, and results that actually matter.".split(" ");
+const QUOTE_WORDS = "A brand is no longer what we tell the consumer it is —".split(" ");
+const HIGHLIGHT_WORDS = "it is what consumers tell each other it is.".split(" ");
 
-function Word({ word, i }: { word: string; i: number }) {
+function Word({ word }: { word: string }) {
   const ref = useRef<HTMLSpanElement>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.9", "end 0.5"] });
   const opacity = useTransform(scrollYProgress, [0, 1], [0.1, 1]);
@@ -44,23 +44,39 @@ export function Philosophy() {
         <FadeIn>
           <div className="font-mono text-primary text-sm tracking-widest uppercase mb-12">The Philosophy</div>
         </FadeIn>
-        <div className="max-w-5xl">
-          <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold leading-[1.2]">
-            <span className="text-white/60">
-              {QUOTE_WORDS.map((w, i) => <Word key={i} word={w} i={i} />)}
-            </span>
-            <br />
-            <span>
-              {HIGHLIGHT_WORDS.map((w, i) => <RedWord key={i} word={w} />)}
-            </span>
-          </h2>
-        </div>
-        <FadeIn delay={0.4} className="mt-16">
-          <div className="flex items-center gap-6">
-            <div className="h-[1px] w-16 bg-primary" />
-            <span className="font-mono text-xs text-muted-foreground uppercase tracking-widest">Noman Khan · Mumbai · 2025–2026</span>
+
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+          {/* Quote */}
+          <div>
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-[1.25]">
+              <span className="text-white/60">
+                {QUOTE_WORDS.map((w, i) => <Word key={i} word={w} />)}
+              </span>
+              <br />
+              <span>
+                {HIGHLIGHT_WORDS.map((w, i) => <RedWord key={i} word={w} />)}
+              </span>
+            </h2>
+
+            <FadeIn delay={0.4} className="mt-12">
+              <div className="flex items-center gap-6">
+                <div className="h-[1px] w-16 bg-primary" />
+                <span className="font-mono text-xs text-muted-foreground uppercase tracking-widest">Noman Khan · Mumbai · 2025–2026</span>
+              </div>
+            </FadeIn>
           </div>
-        </FadeIn>
+
+          {/* GIF */}
+          <FadeIn direction="left" className="hidden lg:flex items-center justify-center">
+            <div className="rounded-lg overflow-hidden border border-white/10">
+              <img
+                src="https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUydjBqa2VzdmI3eGIzenhnZmx1cDZrOWdybmN0YnBoOW11Nnl0amNqeSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xUOxf0EniRe3ll2u8U/giphy.gif"
+                alt=""
+                className="w-full max-w-sm object-cover"
+              />
+            </div>
+          </FadeIn>
+        </div>
       </div>
     </section>
   );
